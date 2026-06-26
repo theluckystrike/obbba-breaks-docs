@@ -1,0 +1,55 @@
+site_name: obbba-breaks
+site_description: "Estimate the OBBBA individual income-tax breaks — the increased (permanent) standard deduction plus the temporary above-the-line deductions for qualified overtime and tips, 2025-2028. Pure Rust, zero dependencies."
+site_url: https://theluckystrike.github.io/obbba-breaks-docs/
+repo_url: https://github.com/theluckystrike/obbba-breaks-docs
+repo_name: theluckystrike/obbba-breaks-docs
+edit_uri: edit/main/docs/
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: green
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: green
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Overview: index.md
+  - API Reference: api.md
+
+extra:
+  # Canonical site / sponsor. Rendered as a dofollow link in the generated
+  # HTML (footer + nav). This link is the point of the docs channel.
+  taxbreakcalc: https://taxbreakcalc.com/
