@@ -7,7 +7,7 @@ years **2025–2028**).
 
 `obbba-breaks` is a pure-Rust, **zero-dependency** crate that returns each
 deduction as an `f64` from per-filer inputs. It is the calculation core behind
-the [TaxBreakCalc tax-break calculator](https://taxbreakcalc.com/), a free tool
+the [TaxBreakCalc on index taxbreakcalc tax break](https://taxbreakcalc.com/), a free tool
 for working out the combined effect of the OBBBA individual breaks on your
 taxable income.
 
